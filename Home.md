@@ -1,4 +1,4 @@
-Welcome to the Flu-GLUE wiki!
+Welcome to the **Flu-GLUE** wiki!
 
 Flu-GLUE is a sequence-oriented resource for comparative genomic analysis of influenza viruses, developed using the GLUE software framework. It provides a freely accessible, public-facing platform that offers a phylogenetically-structured collection of all publicly available influenza sequence data. 
 
