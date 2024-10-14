@@ -1,5 +1,5 @@
 
-**Flu-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Core-Schema) through the incorporation of additional fields in the sequence table, and several custom tables.
+**Flu-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Project-Data-Model) through the incorporation of additional fields in the sequence table, and several custom tables.
 
 Schema extensions for **Flu-GLUE** are defined in **[this project build file](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/glue/build/core/fluSchemaExtensions.glue)**.
 
