@@ -23,13 +23,8 @@
 3. **[[Sequence Data]]**
 4. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree-in-Flu-GLUE)**
 5. **[[Phylogenetic Trees]]**
-6. **[[Serotype Recognition]]**
+6. **[[Subtype Recognition]]**
 7. **[[Genotyping Tools]]**
-
-## Dengue NCBI Extension
-
-1. **[[Install Options]]**
-2. **[[NCBI-Sequence Data]]**
 
 ## Usage
 
