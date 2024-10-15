@@ -116,3 +116,5 @@ To export the process GenBank sequence entries, execute the following command on
 Mode path: /
 GLUE> run file glue/idv/idvExportProcessedData.glue
 ```
+
+* * * * *
