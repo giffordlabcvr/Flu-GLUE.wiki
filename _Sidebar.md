@@ -26,6 +26,13 @@
 6. **[[Subtype Recognition]]**
 7. **[[Genotyping Tools]]**
 
+## Expanding the Dataset
+
+
+
+## NCBI Filtering
+
+
 ## Usage
 
 1. **[Sequences](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Sequence-Manipulation)**
