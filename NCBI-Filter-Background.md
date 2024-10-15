@@ -1,4 +1,4 @@
-<img src="md/flu-filter-logo.png" align="right" alt="" width="260" />
+<img src="images/flu-filter-logo.png" align="right" alt="" width="260" />
 
 Large quantities of influenza virus genome sequence data are publicly available via [**GenBank**](https://www.ncbi.nlm.nih.gov/nuccore). However, GenBank serves as a comprehensive repository for genetic information across all domains of life and was not developed specifically for viral data. Consequently, Influenza virus researchers face a number of data integration and comparison challenges when using GenBank, including:
 
