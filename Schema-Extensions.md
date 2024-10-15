@@ -1,6 +1,6 @@
 ## GLUE Schema Extensions Overview
 
-GLUE's **[core schema](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Project-Data-Model)** is designed to organize virus nucleotide data, serving as the foundation for the standard, built-in analysis functionality across all GLUE projects. While the core schema is essential, many analyses require additional, project-specific data items that are not part of the core schema. These auxiliary data objects often have structured relationships with the core schema, enhancing the value of the nucleotide data.
+GLUE's **[core schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Project-Data-Model)** is designed to organize virus nucleotide data, serving as the foundation for the standard, built-in analysis functionality across all GLUE projects. While the core schema is essential, many analyses require additional, project-specific data items that are not part of the core schema. These auxiliary data objects often have structured relationships with the core schema, enhancing the value of the nucleotide data.
 
 To accommodate these auxiliary data, GLUE allows **schema extensions**. Schema extensions enable the addition of new fields to existing objects, the creation of custom tables (new object types), and the establishment of custom relational links between tables. This flexible mechanism allows users to extend the database schema on a per-project basis, using a streamlined set of concepts and commands.
 
@@ -12,9 +12,9 @@ Schema extensions in GLUE can be applied to model various types of data, includi
 -   **Patient-related data**, such as sequences collected from the same patient at different times.
 -   **Associations between sequences** originating from the same sample, e.g., different segments of a segmented virus.
 
-### Example: Dengue-GLUE m49 Schema Extension
+### Example: Flu-GLUE m49 Schema Extension
 
-The Dengue-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M49 standard](https://unstats.un.org/unsd/methodology/m49/)**. This standard, also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
+The Flu-GLUE project illustrates the use of schema extensions. In this project, several custom fields are added to the standard GLUE Sequence table. Additionally, each Sequence can be linked to a country of origin, a custom object type defined within the schema extension. Countries are further classified into geographical regions, based on the United Nations **[M49 standard](https://unstats.un.org/unsd/methodology/m49/)**. This standard, also known as the "UN M49," assigns numeric codes to countries, areas, and regions for statistical analysis and comparison. These codes are widely used in international data exchange, statistical reporting, and analysis. The M49 classification includes:
 
 -   **Country codes**: Numeric codes assigned to individual countries.
 -   **Area codes**: Codes assigned to regions or areas that may encompass multiple countries.
@@ -22,9 +22,9 @@ The Dengue-GLUE project illustrates the use of schema extensions. In this projec
 
 For example, the United States has an M49 code of 840, and the European Union has a code of 155. These codes facilitate the organization and comparison of statistical data across different countries and regions. Incorporating the M49 standard into GLUE projects allows for standardised analyses of virus sequence variation by global region of isolation.
 
-The Entity-Relationship diagram below demonstrates the schema extension used in Dengue-GLUE.
+The Entity-Relationship diagram below demonstrates the schema extension used in Flu-GLUE.
 
-![Dengue-GLUE schema extensions](./images/exampleSchemaExtension.png)
+![Flu-GLUE schema extensions](./images/exampleSchemaExtension.png)
 
 
 ## Key Aspects of Schema Extensions
@@ -42,7 +42,7 @@ The key elements involved in working with schema extensions are:
 
 ## Defining Custom Tables and Fields
 
-A project's schema is extended by executing commands in the Schema mode. In the Dengue-GLUE project, all schema extension commands are executed from the `exampleSchemaExtensions.glue` file, with M.49-related extensions handled in the `m49SchemaExtension.glue` file.
+A project's schema is extended by executing commands in the Schema mode. In the Flu-GLUE project, all schema extension commands are executed from the `exampleSchemaExtensions.glue` file, with M.49-related extensions handled in the `m49SchemaExtension.glue` file.
 
 For example, to define custom tables for the regions, sub-regions, intermediate regions, and countries as per M.49, the following commands are used:
 
@@ -69,9 +69,9 @@ table m49_country
 exit
 ```
 
-Custom fields can also be added to standard GLUE object types, using the same `create field` command within the Table mode. In Dengue-GLUE, several custom fields are added to the Sequence table:
+Custom fields can also be added to standard GLUE object types, using the same `create field` command within the Table mode. In Flu-GLUE, several custom fields are added to the Sequence table:
 
-The **Dengue-GLUE** project contains a schema extension related which we will use for illustration. Firstly, various custom fields are added to the standard GLUE *Sequence* table. In addition *Sequences* may each be linked with a country of origin, which is defined as a custom object type. Countries are classified and grouped into geographical regions (also custom objects) based on the United Nations [M.49 system](https://unstats.un.org/unsd/methodology/m49/). This could be used for example to analyse sequence variation in association with global region of origin. The schema extension is shown in the Entity-Relationship diagram below.
+The **Flu-GLUE** project contains a schema extension related which we will use for illustration. Firstly, various custom fields are added to the standard GLUE *Sequence* table. In addition *Sequences* may each be linked with a country of origin, which is defined as a custom object type. Countries are classified and grouped into geographical regions (also custom objects) based on the United Nations [M.49 system](https://unstats.un.org/unsd/methodology/m49/). This could be used for example to analyse sequence variation in association with global region of origin. The schema extension is shown in the Entity-Relationship diagram below.
 
 ```
 table sequence
@@ -251,7 +251,7 @@ Field values and link targets can be populated from GenBank XML using the `genba
 
 ### Scripting for Bulk Operations
 
-GLUE's **[scripting layer](https://github.com/giffordlabcvr/Dengue-GLUE/wiki/Scripting-Layer)** provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
+GLUE's **[scripting layer](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Scripting-Layer)** provides flexibility for bulk operations. For example, the following JavaScript program populates the `m49_sub_region` table using a tabular data file:
 
 ```
 var subRegions;
