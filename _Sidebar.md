@@ -10,7 +10,7 @@
 ## GLUE Concepts
 
 1. **[[Project Data Model]]**
-2. **[[Interacting with Projects]]**
+2. **[[Command Layer]]**
 3. **[Schema Extensions](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Schema-Extensions)**
 4. **[Alignment Tree Concept](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree)**
 5. **[[Variations]]**
