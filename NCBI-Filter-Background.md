@@ -1,5 +1,3 @@
-# Issues Associated with Using GenBank Influenza Data
-
 Influenza virus researchers face a number of data integration and comparison challenges when using GenBank. These include:
 
 ### i. Separate Entries for Each Segment  
