@@ -28,9 +28,13 @@
 
 ## Expanding the Dataset
 
+1. **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)**
 
 
 ## NCBI Filtering
+
+1. **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/NCBI-Filter-Background)**
+2. **[[Filtering Process]]**
 
 
 ## Usage
