@@ -12,9 +12,10 @@
 1. **[[Project Data Model]]**
 2. **[[Command Layer]]**
 3. **[Schema Extensions](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Schema-Extensions)**
-4. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree)**
-5. **[[Variations]]**
-6. **[[Scripting Layer]]**
+4. **[[Modules]]**
+5. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree)**
+6. **[[Variations]]**
+7. **[[Scripting Layer]]**
 
 ## Flu Core Project
 
