@@ -48,14 +48,11 @@ To begin using Flu-GLUE for comparative genomic analysis of influenza viruses, f
 
 1.  **Install GLUE:** First, install the GLUE software framework. You can either opt for a native installation or use Docker, depending on your system setup.
 
-2.  **Download and Install the Flu-GLUE Project:** Flu-GLUE can be installed as a prebuilt database for rapid setup, or it can be built from scratch through a local project build process for more customization.
+2.  **Download and Install the Flu-GLUE Core Project:** Flu-GLUE can be installed as a prebuilt database for rapid setup, or it can be built from scratch through a local project build process for more customization.
 
-3.  **Utilize the GenBank Filtering Tools:** Enhance your data analysis by using the provided GenBank filtering tools to process influenza virus sequence data from GenBank. These tools will help you:
+3.  **Extend the Project as Required:** The Flu-GLUE repository contains an isolate-oriented database of influenza virus sequences. All sequences and isolates have been preprocessed to validate and standardize metadata, recognize segments and perform genotyping. The isolate database can be used to selectively import publicly available sequences into your Flu-GLUE instance.
 
-    -   Download and process GenBank sequence entries for IAV, IBV, ICV, and IDV.
-    -   Validate and standardize metadata.
-    -   Recognize segments and perform genotyping.
-    -   Export processed data for use in Flu-GLUE.
+By following these steps, you can leverage Flu-GLUE to conduct comprehensive comparative genomic analyses of influenza viruses, benefiting from a collaborative, decentralized approach to data and tool sharing in the field of influenza genomics.
 
 By following these steps, you can leverage Flu-GLUE to conduct comprehensive comparative genomic analyses of influenza viruses, benefiting from a collaborative, decentralized approach to data and tool sharing in the field of influenza genomics.
 
