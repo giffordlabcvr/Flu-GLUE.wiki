@@ -1,14 +1,14 @@
-### Welcome to the Flu-GLUE User Guide!
+## Welcome to the Flu-GLUE User Guide!
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the GLUE software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
 **Influenza viruses** are members of the **Orthomyxoviridae** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
 
-### Decentralized Data Sharing
+## Decentralized Data Sharing
 
 Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. In contrast to centralized resources like **GISAID** and **VIPR**, which follow a "hub-and-spoke" model, Flu-GLUE encourages active collaboration among researchers. Platforms like **NextStrain**, which aggregate data from GenBank and GISAID, act as "spokes" by utilizing centralized data but not necessarily facilitating direct collaboration between users. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
 
-### GenBank Filtering Tools
+## GenBank Filtering Tools
 
 An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools**. These tools enhance the usability of influenza virus data from GenBank by:
 
@@ -24,7 +24,7 @@ An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools*
 
 By incorporating these filtering tools, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
 
-### Key Features
+## Key Features
 
 -   **Comprehensive Database:** Flu-GLUE integrates influenza genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all major influenza lineages (IAV, IBV, ICV, IDV).
 
@@ -42,7 +42,7 @@ By incorporating these filtering tools, Flu-GLUE introduces a higher level of or
 
 -   **Extensible Resource:** The core Flu-GLUE project can be extended with additional layers, openly available via GitHub, enabling customized analyses and further project-specific developments.
 
-### Getting Started
+## Getting Started
 
 To begin using Flu-GLUE for comparative genomic analysis of influenza viruses, follow these steps:
 
