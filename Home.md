@@ -6,23 +6,8 @@ Flu-GLUE is an open resource supporting the comparative genomic analysis of infl
 
 ## Decentralized Data Sharing
 
-Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. In contrast to centralized resources like the **Global Initiative on Sharing All Influenza Data (GISAID)** and **Bacterial and Viral Bioinformatics Resource Center (BV-BRC) **, which follow a "hub-and-spoke" model, Flu-GLUE encourages active collaboration among researchers. Platforms like **NextStrain**, which aggregate data from GenBank and GISAID, act as "spokes" by utilizing centralized data but not necessarily facilitating direct collaboration between users. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
+Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. In contrast to centralized resources like the **Global Initiative on Sharing All Influenza Data (GISAID)** and **Bacterial and Viral Bioinformatics Resource Center (BV-BRC)**, which follow a "hub-and-spoke" model, Flu-GLUE encourages active collaboration among researchers. Platforms like **NextStrain**, which aggregate data from GenBank and GISAID, act as "spokes" by utilizing centralized data but not necessarily facilitating direct collaboration between users. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
 
-## GenBank Filtering Tools
-
-An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools**. These tools enhance the usability of influenza virus data from GenBank by:
-
--   **Capturing Links Between Sequences and Isolates:** Establishing connections between sequences and their corresponding isolates to ensure data consistency.
-
--   **Validating and Standardizing Metadata:** Addressing issues like redundancy, variable data quality, and non-standard definitions by validating and standardizing sequence-associated metadata.
-
--   **Segment Recognition and Genotyping:** Independently confirming the segment origin of sequences and performing genotyping, which is crucial for influenza virus classification.
-
--   **Redundancy Management:** Handling redundant sequences by selecting the best representative for each isolate segment.
-
--   **Incomplete Isolate Identification:** Identifying isolates with missing segment sequences and exporting this information for further analysis.
-
-By incorporating these filtering tools, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
 
 ## Key Features
 
