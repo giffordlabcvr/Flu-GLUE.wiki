@@ -2,7 +2,7 @@
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the GLUE software framework. This resource is designed to facilitate the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, with a focus on enhancing collaborative research through decentralized data sharing.
 
-**Influenza viruses** are members of the **Orthomyxoviridae** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge, driven by the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
+**Influenza viruses** are members of the ***Orthomyxoviridae*** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge, driven by the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
 
 ### Decentralized Data Sharing
 
