@@ -6,4 +6,22 @@ Large quantities of influenza virus genome sequence data are publicly available 
 - **Lack of Standardised Isolate Information**: GenBank lacks a standardized format for recording isolate-associated information, such as the geographical location of sample collection, host species, date of isolation, and clinical data. As a result, researchers may encounter inconsistencies or incomplete information across different entries. This hampers efforts to conduct comprehensive analyses, track viral spread, and understand the epidemiology of influenza strains.
 - **Quality Control and Data Verification**: With the vast amount of data submitted to GenBank, maintaining quality control and verifying the accuracy of submitted sequences and associated metadata can be an overwhelming task. Inaccurate or poorly annotated entries may lead to erroneous conclusions in research studies and impede the progress of influenza virus research.
 
+
+## GenBank Filtering Tools
+
+An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools**. These tools enhance the usability of influenza virus data from GenBank by:
+
+-   **Capturing Links Between Sequences and Isolates:** Establishing connections between sequences and their corresponding isolates to ensure data consistency.
+
+-   **Validating and Standardizing Metadata:** Addressing issues like redundancy, variable data quality, and non-standard definitions by validating and standardizing sequence-associated metadata.
+
+-   **Segment Recognition and Genotyping:** Independently confirming the segment origin of sequences and performing genotyping, which is crucial for influenza virus classification.
+
+-   **Redundancy Management:** Handling redundant sequences by selecting the best representative for each isolate segment.
+
+-   **Incomplete Isolate Identification:** Identifying isolates with missing segment sequences and exporting this information for further analysis.
+
+By incorporating these filtering tools, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
+
+
 * * * * *
