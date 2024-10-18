@@ -13,7 +13,7 @@ Traditional approaches to influenza genome data analysis often rely on **central
 
 **Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**.
 
-By fostering collaboration within a **distributed network**, Flu-GLUE can promote the emergence of **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
+By enabling collaboration within a **distributed network**, Flu-GLUE aims to foster  **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
 
 ## Key Features
 
