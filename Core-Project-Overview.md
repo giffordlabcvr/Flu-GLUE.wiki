@@ -1,5 +1,4 @@
-Core Design and Flexibility
----------------------------
+## Designed for Flexibility
 
 Flu-GLUE is structured around a **minimal 'core' project**, which can be expanded with additional data and tools as needed. This **layered project structure** allows users to build on a robust foundation while adding specialized data and logic for specific research purposes. The **core project** includes:
 
@@ -14,8 +13,7 @@ These core components support essential comparative genomics tasks such as **fea
 
 Flu-GLUE's **layered project structure** allows users to selectively import sequences based on specific research needs, preventing computational overload while maintaining analytical precision. This ensures that analyses remain feasible even with large datasets, by incorporating only the data relevant to the specific study at hand.
 
-Core Features
--------------
+## Core Features
 
 In addition to its flexible design, Flu-GLUE integrates diverse **publicly available influenza genome data** and offers a suite of powerful tools to support comprehensive genomic analysis:
 
