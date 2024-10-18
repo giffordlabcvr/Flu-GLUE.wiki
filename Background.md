@@ -8,8 +8,8 @@ Flu-GLUE promotes a **decentralized model** of data sharing, enabling researcher
 
 Flu-GLUE includes tools specifically designed to **process and filter influenza virus sequence data from GenBank**. These tools ensure a high level of order by linking sequences to isolates, standardizing metadata, and validating the data:
 
-1.  **Console-based PERL program**: Processes cleaned, validated influenza virus sequence data, checking metadata consistency and selecting the best representative sequences. It generates GLUE module definitions and console code for selective import into Flu-GLUE.
-2.  **GLUE Projects for each influenza species**: These projects can download influenza sequence data from GenBank, extract metadata, validate data fields, and rapidly perform genotyping across genome segments.
+1.  **GLUE Projects for each influenza species**: These projects can download influenza sequence data from GenBank, extract metadata, validate data fields, and rapidly perform genotyping across genome segments.
+2.  **Console-based PERL program**: Processes cleaned, validated influenza virus sequence data, checking metadata consistency and selecting the best representative sequences. It generates GLUE module definitions and console code for selective import into Flu-GLUE.
 
 This flexible, modular approach allows users to integrate the latest GenBank entries into their Flu-GLUE projects, ensuring that their analyses remain up-to-date and accurate.
 
