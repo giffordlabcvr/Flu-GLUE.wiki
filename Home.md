@@ -1,12 +1,12 @@
 ## Welcome to the Flu-GLUE User Guide!
 
-Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
-
 **Influenza viruses** are members of the **Orthomyxoviridae** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
 
-## Decentralized Data Sharing
+<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
 
-Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. In contrast to centralized resources like the **Global Initiative on Sharing All Influenza Data (GISAID)** and **Bacterial and Viral Bioinformatics Resource Center (BV-BRC)**, which follow a "hub-and-spoke" model, Flu-GLUE encourages active collaboration among researchers. Platforms like **NextStrain**, which aggregate data from GenBank and GISAID, act as "spokes" by utilizing centralized data but not necessarily facilitating direct collaboration between users. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
+Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
+
+Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
 
 
 ## Key Features
