@@ -9,9 +9,9 @@ Flu-GLUE is an open resource supporting the comparative genomic analysis of infl
 
 <img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
 
-Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. This model restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. For example, platforms like **GISAID** and **GenBank** act as centralized hubs that aggregate data, while resources such as **NextStrain** are spokes, integrating and analyzing data from these hubs. However, this fragmentation limits the sharing of resources and prevents researchers from fully benefiting from each other's work.
+Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. This model restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
 
-**Flu-GLUE** addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**. It fosters collaboration within a **distributed network**, empowering researchers to create a **user-driven community** that develops shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
+**Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**. By fostering collaboration within a **distributed network**, Flu-GLUE can promote the emergence of **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
 
 ## Key Features
 
