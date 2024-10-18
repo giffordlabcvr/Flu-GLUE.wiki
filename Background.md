@@ -10,8 +10,5 @@ Flu-GLUE promotes a **decentralized model** of data sharing, enabling researcher
 
 Flu-GLUE is designed to be deployed in a variety of computational environments. It can be used as part of a **local analysis pipeline** or integrated into a **microservices architecture**, making it suitable for both **epidemiological research** and **basic research** settings. Its modular structure enables users to **customize and extend** the platform to meet specific project needs, whether by adding layers for specialized data or configuring the system to handle large-scale analyses.
 
-## Promoting Collaboration and Reproducibility
-
-A core strength of **Flu-GLUE** is its ability to foster collaboration and reproducibility in influenza genomics. By promoting **decentralized data sharing** and a community-driven approach, Flu-GLUE enables researchers to build upon each other's work. This collaborative platform supports the development of **shared tools**, **common standards**, and **best practices** for genomic analysis, ensuring consistency and accuracy across different research projects. In doing so, Flu-GLUE helps researchers address the **pandemic prevention** and **influenza research** challenges posed by rapidly evolving viruses.
 
 * * * * *
