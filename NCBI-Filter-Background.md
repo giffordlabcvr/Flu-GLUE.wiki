@@ -6,10 +6,14 @@ Large quantities of influenza virus genome sequence data are publicly available 
 - **Lack of Standardised Isolate Information**: GenBank lacks a standardized format for recording isolate-associated information, such as the geographical location of sample collection, host species, date of isolation, and clinical data. As a result, researchers may encounter inconsistencies or incomplete information across different entries. This hampers efforts to conduct comprehensive analyses, track viral spread, and understand the epidemiology of influenza strains.
 - **Quality Control and Data Verification**: With the vast amount of data submitted to GenBank, maintaining quality control and verifying the accuracy of submitted sequences and associated metadata can be an overwhelming task. Inaccurate or poorly annotated entries may lead to erroneous conclusions in research studies and impede the progress of influenza virus research.
 
-
 ## GenBank Filtering Tools
 
-An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools**. These tools enhance the usability of influenza virus data from GenBank by:
+Flu-GLUE includes tools specifically designed to **process and filter influenza virus sequence data from GenBank**. These tools ensure a high level of order by linking sequences to isolates, standardizing metadata, and validating the data:
+
+1.  **GLUE Projects for each influenza species**: These projects can download influenza sequence data from GenBank, extract metadata, validate data fields, and rapidly perform genotyping across genome segments.
+2.  **Console-based PERL program**: Processes cleaned, validated influenza virus sequence data, checking metadata consistency and selecting the best representative sequences. It generates GLUE module definitions and console code for selective import into Flu-GLUE.
+
+The **GenBank filtering tools tools enhance the usability of influenza virus data from GenBank by:
 
 -   **Capturing Links Between Sequences and Isolates:** Establishing connections between sequences and their corresponding isolates to ensure data consistency.
 
@@ -21,7 +25,7 @@ An integral component of Flu-GLUE is the inclusion of **GenBank filtering tools*
 
 -   **Incomplete Isolate Identification:** Identifying isolates with missing segment sequences and exporting this information for further analysis.
 
-By incorporating these filtering tools, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
+Via this filtering process, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
 
 
 * * * * *
