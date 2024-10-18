@@ -5,7 +5,7 @@
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
 
-## Decentralized Data Sharing
+## Decentralized Networks for Sharing Influenza Data and Analysis Tools
 
 <img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
 
