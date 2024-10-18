@@ -19,7 +19,7 @@
 
 ## Flu Core Project
 
-1. **[Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
+1. **[Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Core-Project-Overview)**
 2. **[Database Schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
 3. **[[Genome Features]]**
 4. **[[Sequence Data]]**
