@@ -6,6 +6,8 @@ Flu-GLUE is an open resource supporting the comparative genomic analysis of infl
 
 ## Decentralized Data Sharing
 
+<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
+
 Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. In contrast to centralized resources like the **Global Initiative on Sharing All Influenza Data (GISAID)** and **Bacterial and Viral Bioinformatics Resource Center (BV-BRC)**, which follow a "hub-and-spoke" model, Flu-GLUE encourages active collaboration among researchers. Platforms like **NextStrain**, which aggregate data from GenBank and GISAID, act as "spokes" by utilizing centralized data but not necessarily facilitating direct collaboration between users. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
 
 
