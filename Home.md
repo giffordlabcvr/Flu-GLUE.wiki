@@ -13,9 +13,6 @@ Traditional approaches to influenza genome data analysis often rely on **central
 
 **Flu-GLUE** addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**. It fosters collaboration within a **distributed network**, empowering researchers to create a **user-driven community** that develops shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
 
-Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
-
-
 ## Key Features
 
 -   **Comprehensive Database:** Flu-GLUE integrates influenza genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all major influenza lineages (IAV, IBV, ICV, IDV).
