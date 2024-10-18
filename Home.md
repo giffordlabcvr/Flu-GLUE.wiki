@@ -1,8 +1,8 @@
 ## Welcome to the Flu-GLUE User Guide!
 
-**Influenza viruses** are members of the **Orthomyxoviridae** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
-
 <img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
+
+**Influenza viruses** are members of the **Orthomyxoviridae** family, known for causing seasonal epidemics of respiratory disease worldwide. The segmented genomes of these viruses consist of negative-sense, single-stranded RNA. The ongoing evolution of influenza viruses presents a significant public health challenge due to the emergence of new strains capable of causing seasonal outbreaks or even pandemics.
 
 Flu-GLUE is an open resource supporting the comparative genomic analysis of influenza viruses, developed using the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework. This resource facilitates the study of **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**, emphasizing collaborative research through decentralized data sharing.
 
