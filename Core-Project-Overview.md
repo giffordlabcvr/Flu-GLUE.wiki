@@ -12,7 +12,7 @@ These core components support essential comparative genomics tasks such as **fea
 
 ### Managing Large Datasets
 
-Flu-GLUE is particularly well-suited to handle the vast quantity of influenza sequence data, especially for **IAV**, where millions of sequences are publicly available. The **layered project structure** allows users to selectively import sequences based on specific research needs, preventing computational overload while maintaining analytical precision. This ensures that analyses remain feasible even with large datasets, by incorporating only the data relevant to the specific study at hand.
+Flu-GLUE's **layered project structure** allows users to selectively import sequences based on specific research needs, preventing computational overload while maintaining analytical precision. This ensures that analyses remain feasible even with large datasets, by incorporating only the data relevant to the specific study at hand.
 
 Core Features
 -------------
@@ -24,3 +24,5 @@ In addition to its flexible design, Flu-GLUE integrates diverse **publicly avail
 -   **Phylogenetic Reconstruction**: Build evolutionary trees to track the spread and genetic diversification of influenza viruses.
 
 Flu-GLUE also offers **validated and standardized data** through its GenBank filtering tools, which process and clean influenza virus sequence data from GenBank. These tools help manage sequence-associated metadata, resolve redundancies, and ensure high-quality data is imported for further analysis.
+
+* * * * *
