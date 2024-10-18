@@ -19,13 +19,14 @@
 
 ## Flu Core Project
 
-1. **[Database Schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
-2. **[[Genome Features]]**
-3. **[[Sequence Data]]**
-4. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree-in-Flu-GLUE)**
-5. **[[Phylogenetic Trees]]**
-6. **[[Subtype Recognition]]**
-7. **[[Genotyping Tools]]**
+1. **[Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
+2. **[Database Schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
+3. **[[Genome Features]]**
+4. **[[Sequence Data]]**
+5. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree-in-Flu-GLUE)**
+6. **[[Phylogenetic Trees]]**
+7. **[[Subtype Recognition]]**
+8. **[[Genotyping Tools]]**
 
 ## Expanding the Dataset
 
