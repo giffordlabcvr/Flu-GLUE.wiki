@@ -1,4 +1,4 @@
-## Designed for Flexibility
+## Design Overview
 
 Flu-GLUE is structured around a **minimal 'core' project**, which can be expanded with additional data and tools as needed. This **layered project structure** allows users to build on a robust foundation while adding specialized data and logic for specific research purposes. The **core project** includes:
 
