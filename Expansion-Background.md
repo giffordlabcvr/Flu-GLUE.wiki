@@ -7,19 +7,4 @@
 | Influenza C virus | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_incomplete_isolates.tsv) |
 | Influenza D virus | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_incomplete_isolates.tsv) |
 
-
-
-
-
-
-
-
-Add in filtered sequences.
-
-Quality of the metadata of the filtered set.
-
-Need for updates. 
-
-Scripts included in this repository. 
-
-GLUE projects used to perform the filtering.
+* * * * *
