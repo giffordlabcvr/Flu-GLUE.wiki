@@ -25,7 +25,7 @@
 4. **[[Sequence Data]]**
 5. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree-in-Flu-GLUE)**
 6. **[[Phylogenetic Trees]]**
-7. **[[Subtype Recognition]]**
+7. **[[Segment Recognition]]**
 8. **[[Genotyping Tools]]**
 
 ## Expanding the Dataset
