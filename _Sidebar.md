@@ -1,3 +1,5 @@
+# Flu-GLUE
+
 ## Overview & Installation
 
 1. **[Home](https://github.com/giffordlabcvr/Flu-GLUE/wiki)**
@@ -30,9 +32,12 @@
 1. **[Sequences](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Sequence-Manipulation)**
 2. **[Alignments](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Working-With-Alignments-in-GLUE)**
 3. **[Mutation Frequencies](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Mutation-Frequencies)**
+
 * * * * *
 
-## GLUE User Guide
+# GLUE Framework
+
+## User Guide
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
@@ -42,7 +47,7 @@
 6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
 7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
 
-## GLUE Command Reference
+## Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
