@@ -6,6 +6,8 @@ Flu-GLUE encompasses all four recognized influenza virus species: **influenza A 
 
 Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
 
+* * * * *
+
 ## Flexible Deployment
 
 Flu-GLUE is designed to be deployed in a variety of computational environments. It can be used as part of a **local analysis pipeline** or integrated into a **microservices architecture**, making it suitable for both **epidemiological research** and **basic research** settings. Its modular structure enables users to **customize and extend** the platform to meet specific project needs, whether by adding layers for specialized data or configuring the system to handle large-scale analyses.
