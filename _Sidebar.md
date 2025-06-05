@@ -44,9 +44,9 @@
 
 
 
-# **Appendix 2: GLUE Framework Reference**
+# **Appendices 
 
-## User Guide
+## GLUE User Guide (GitHub Wiki)
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
@@ -56,10 +56,11 @@
 6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
 7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
 
-## Command Reference
+## GLUE Command Reference (GLUE Website@CVR)
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
 3. **[Module Type Reference](http://glue-tools.cvr.gla.ac.uk/#/moduleReference)**
+
 
 * * * * *
