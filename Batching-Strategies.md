@@ -1,9 +1,5 @@
-Batching Strategies
-===================
-
 > This page explains the **batch-based import strategy** used in Flu-GLUE filtering projects to manage large GenBank datasets efficiently and reproducibly.
 
-* * * * *
 
 Why Batching?
 -------------
