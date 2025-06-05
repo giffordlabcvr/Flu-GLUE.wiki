@@ -20,7 +20,6 @@
 7. **[[Segment Recognition]]**
 8. **[[Genotyping Tools]]**
 
-## Expanding the Dataset
 
 
 ## Expanding the Dataset
