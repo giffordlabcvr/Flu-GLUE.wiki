@@ -31,7 +31,9 @@
 
 * * * * *
 
-# **Appendix 1: Dataset Filtering Projects**
+# Appendices
+
+## 1. Dataset Filtering
 
 1.  **Overview and Rationale**
 2.  **Data Acquisition from GenBank**
@@ -42,11 +44,7 @@
 7.  **Classification and Segment Recognition**
 8.  **Exporting and Consolidating Filtered Data**
 
-
-
-# **Appendices 
-
-## GLUE User Guide (GitHub Wiki)
+## GLUE User Guide
 
 1. **[Project Data Model](https://github.com/giffordlabcvr/gluetools/wiki/Core-Schema)**
 2. **[Schema Extensions](https://github.com/giffordlabcvr/gluetools/wiki/Schema-Extensions)**
@@ -56,7 +54,7 @@
 6. **[Scripting Layer](https://github.com/giffordlabcvr/gluetools/wiki/Scripting-Layer)**
 7. **[Freemarker Templates](https://github.com/giffordlabcvr/gluetools/wiki/Freemarker-Templates)**
 
-## GLUE Command Reference (GLUE Website@CVR)
+## GLUE Command Reference
 
 1. **[Command Mode Reference](http://glue-tools.cvr.gla.ac.uk/#/commandModes)**
 2. **[Mode Non-Specific Commands](http://glue-tools.cvr.gla.ac.uk/#/nonModeCommands)**
