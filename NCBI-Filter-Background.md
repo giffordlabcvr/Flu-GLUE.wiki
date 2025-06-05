@@ -39,3 +39,48 @@ Via this filtering process, Flu-GLUE introduces a higher level of order to influ
 
 
 * * * * *
+
+
+### **Filtering Workflow and Design Rationale**
+
+The Flu-GLUE filtering pipeline was designed to extract and standardize influenza virus sequence data from GenBank, overcoming the platform's lack of virology-specific schema and curation. Each species (IAV, IBV, ICV, IDV) was handled in a separate, minimal GLUE project ("filter project") to streamline the workflow and allow modular reuse.
+
+#### **Separation from Core Project**
+
+Although the filtering projects make use of reference sequences and genome feature definitions also found in the Flu-GLUE core project, they store these definitions locally in simplified schema extensions. This architectural choice was intentional:
+
+-   It keeps the filtering projects lightweight and decoupled from downstream analytics.
+
+-   It ensures reproducibility by embedding all required schema components in each project.
+
+-   It avoids entanglement with the more complex, evolving schema of the Flu-GLUE core.
+
+#### **Iterative, Batch-Based Curation**
+
+Due to hardware limitations and the size of IAV/IBV datasets, sequence data were imported in manageable batches. Each batch went through an **iterative curation loop**:
+
+1.  **Import** using the `GenBankXmlPopulator` module to extract isolate metadata from GenBank XML fields (especially `note`, `source`, and related qualifiers).
+
+2.  **Query and inspect** metadata fields using GLUE's database query tools to detect irregularities and inconsistencies (e.g., misspelled or vague host names).
+
+3.  **Update** the GenBankXmlPopulator configuration---using REGEX rules and FreeMarker templates---to normalize problematic fields in future imports. This included:
+
+    -   Mapping common names to Latin binomials (e.g., "human" → *Homo sapiens*).
+
+    -   Assigning higher-order taxonomic names (e.g., "bird" → class *Aves*) when precise identification was not possible.
+
+    -   Detecting and flagging likely environmental samples.
+
+This process was repeated for each batch until the metadata met curation standards.
+
+#### **Export and Restructuring**
+
+After cleaning each batch, sequences and standardized metadata were exported from GLUE into tabular format. Once all batches were processed, the data were concatenated and restructured outside GLUE using custom PERL scripts to:
+
+-   **Group entries by isolate**, collating sequence data and metadata for the same sampling event.
+
+-   **Link segments to isolates**, enabling the construction of isolate-level databases with complete or partial genomes.
+
+The final curated datasets, along with the filtering project configuration and PERL utilities, are distributed with Flu-GLUE to support transparency, reproducibility, and re-use.
+
+*****
