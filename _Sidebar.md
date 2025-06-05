@@ -27,7 +27,7 @@
 1. **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)**
 2.  **[[Adding New Sequences to the Core Project]]**
 3.  **[[Custom Layers and Use Case-Specific Expansion]]**
-4.  **Integrating User-Generated or Local Data]]**
+4.  **[[Integrating User-Generated or Local Data]]**
 
 ## Usage
 
