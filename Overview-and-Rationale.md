@@ -55,5 +55,5 @@ The filtering pipeline includes the following stages:
 
 6.  **Isolate Compression and Export** performed via in-GLUE logic. Segment-level entries are merged into isolate-level tables, which can be filtered or exported.
 
-7.  *(Previously)*: A **PERL-based console tool** was used for some of these steps. While partially superseded by GLUE-native functionality, it remains available for reference (see [Legacy Filtering Tool](#)).
+* * * * *
 
