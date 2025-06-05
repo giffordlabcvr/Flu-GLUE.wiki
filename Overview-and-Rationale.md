@@ -1,41 +1,59 @@
-<img src="images/flu-filter-logo.png" align="right" alt="" width="260" />
+Dataset Filtering Projects: Overview and Rationale
+--------------------------------------------------
 
-Large quantities of influenza virus genome sequence data are publicly available via [**GenBank**](https://www.ncbi.nlm.nih.gov/nuccore). However, GenBank serves as a comprehensive repository for genetic information across all domains of life and was not developed specifically for viral data. Consequently, Influenza virus researchers face a number of data integration and comparison challenges when using GenBank, including:
+<img src="images/flu-filter-logo.png" align="right" alt="flu-filter" width="260" />
 
-- **Separate Entries for Each Segment**:  GenBank stores sequences for each influenza genome segment separately, which can make it cumbersome for researchers to access and analyse all relevant genomic information for a particular strain.
-- **Lack of Standardised Isolate Information**: GenBank lacks a standardized format for recording isolate-associated information, such as the geographical location of sample collection, host species, date of isolation, and clinical data. As a result, researchers may encounter inconsistencies or incomplete information across different entries. This hampers efforts to conduct comprehensive analyses, track viral spread, and understand the epidemiology of influenza strains.
-- **Quality Control and Data Verification**: With the vast amount of data submitted to GenBank, maintaining quality control and verifying the accuracy of submitted sequences and associated metadata can be an overwhelming task. Inaccurate or poorly annotated entries may lead to erroneous conclusions in research studies and impede the progress of influenza virus research.
+### Why Filtering is Needed
 
-## Isolate databases
+Large quantities of influenza virus genome sequence data are available via [**GenBank**](https://www.ncbi.nlm.nih.gov/nuccore). However, GenBank is a broad repository for all domains of life and was not designed specifically for viral data. As a result, influenza researchers face several challenges when using GenBank records directly:
 
-| Influenza Virus Species | Sequence Entries File | Complete Genome Isolates | Incomplete Genome Isolates |
-| --- | --- | --- | --- |
-| Influenza A virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/iav-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/iav_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/iav_incomplete_isolates.tsv) |
-| Influenza B virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/ibv-all-combined.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/ibv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/ibv_incomplete_isolates.tsv) |
-| Influenza C virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/icv-genbank-processed.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/icv_incomplete_isolates.tsv) |
-| Influenza D virus | [Sequence Entries](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/gb_entries/idv-genbank-processed.tsv) | [Complete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_complete_isolates.tsv) | [Incomplete Genome Isolates](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/filter/db/isolates/idv_incomplete_isolates.tsv) |
+-   **Segmented Genome Handling** -- Each influenza segment is stored as a separate sequence entry, making it difficult to reconstruct complete genomes.
 
+-   **Metadata Inconsistencies** -- Critical isolate-level information (e.g., sampling location, host species, collection date) is recorded in inconsistent or ambiguous ways.
 
-## GenBank Filtering Tools
+-   **Quality Control Limitations** -- GenBank records vary in annotation quality, and errors or omissions can impair downstream analysis.
 
-Flu-GLUE includes tools specifically designed to **process and filter influenza virus sequence data from GenBank**. These tools ensure a high level of order by linking sequences to isolates, standardizing metadata, and validating the data:
-
-1.  **GLUE Projects for each influenza species**: These projects can download influenza sequence data from GenBank, extract metadata, validate data fields, and rapidly perform genotyping across genome segments.
-2.  **Console-based PERL program**: Processes cleaned, validated influenza virus sequence data, checking metadata consistency and selecting the best representative sequences. It generates GLUE module definitions and console code for selective import into Flu-GLUE.
-
-The **GenBank filtering tools** enhance the usability of influenza virus data from GenBank by:
-
--   **Capturing Links Between Sequences and Isolates:** Establishing connections between sequences and their corresponding isolates to ensure data consistency.
-
--   **Validating and Standardizing Metadata:** Addressing issues like redundancy, variable data quality, and non-standard definitions by validating and standardizing sequence-associated metadata.
-
--   **Segment Recognition and Genotyping:** Independently confirming the segment origin of sequences and performing genotyping, which is crucial for influenza virus classification.
-
--   **Redundancy Management:** Handling redundant sequences by selecting the best representative for each isolate segment.
-
--   **Incomplete Isolate Identification:** Identifying isolates with missing segment sequences and exporting this information for further analysis.
-
-Via this filtering process, Flu-GLUE introduces a higher level of order to influenza virus sequence data, allowing researchers to efficiently process and analyze large datasets with improved accuracy.
-
+Flu-GLUE introduces a higher level of order by addressing these issues through a structured, reproducible filtering process.
 
 * * * * *
+
+### Purpose of Filtering Projects
+
+The **dataset filtering projects** are standalone GLUE projects developed to support the **import, cleaning, normalization, and export** of large-scale influenza virus sequence data from GenBank. These projects serve as the **first step in preparing high-quality isolate datasets** for Flu-GLUE and related resources.
+
+Although not required for routine Flu-GLUE use, these filtering projects are provided to support **transparency**, **reproducibility**, and **community reuse**.
+
+* * * * *
+
+### Why Use Separate Projects?
+
+Each filtering project is kept lean and focused, with duplicated schema elements (e.g. features, references) to avoid cross-contamination with the Flu-GLUE core. This design achieves:
+
+-   🔹 **Simplicity** -- Filtering logic is modular, readable, and portable.
+
+-   🔹 **Separation of Concerns** -- Core datasets remain stable and curated, unaffected by exploratory or batch-level filtering.
+
+-   🔹 **Reusability** -- Filtering projects can be easily adapted for new virus species or updated datasets.
+
+-   🔹 **Resource Management** -- Filtering large datasets (e.g. IAV) was feasible even on constrained machines through batch-based workflows.
+
+* * * * *
+
+### Filtering Workflow Summary
+
+The filtering pipeline includes the following stages:
+
+1.  **Download from GenBank** using the `ncbiImporter` module and Entrez queries, with batching applied where needed.
+
+2.  **GenBank XML Import and Parsing** using GLUE's `GenBankImporter`, populating metadata via configurable rules.
+
+3.  **Interactive Metadata Curation**, particularly for host species (`iso_host`) and sampling location. Custom rules are iteratively refined in `GenbankXmlPopulator` modules.
+
+4.  **Segment Identification and Genotyping** using constrained alignments and MLCA (where applicable).
+
+5.  **Metadata Consistency & Completeness Checks** using custom JavaScript modules inside GLUE. These identify inconsistencies across segments from the same isolate, record completeness flags, and mark anomalies.
+
+6.  **Isolate Compression and Export** performed via in-GLUE logic. Segment-level entries are merged into isolate-level tables, which can be filtered or exported.
+
+7.  *(Previously)*: A **PERL-based console tool** was used for some of these steps. While partially superseded by GLUE-native functionality, it remains available for reference (see [Legacy Filtering Tool](#)).
+
