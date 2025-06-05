@@ -22,10 +22,13 @@
 
 ## Expanding the Dataset
 
-1. **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)**
-2. **[Filtering](https://github.com/giffordlabcvr/Flu-GLUE/wiki/NCBI-Filter-Background)**
-3. **[[Filtering Process]]**
 
+## Expanding the Dataset
+
+1. **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)**
+2.  **[[Adding New Sequences to the Core Project]]**
+3.  **[[Custom Layers and Use Case-Specific Expansion]]**
+4.  **Integrating User-Generated or Local Data]]**
 
 ## Usage
 
@@ -35,7 +38,20 @@
 
 * * * * *
 
-# GLUE Framework
+# **Appendix 1: Dataset Filtering Projects**
+
+1.  **Overview and Rationale**
+2.  **Data Acquisition from GenBank**
+3.  **Schema Design and Project Simplification**
+4.  **Batching and Resource Constraints**
+5.  **Iterative Metadata Normalization**
+6.  **Reference Set and Alignment Tree Build**
+7.  **Classification and Segment Recognition**
+8.  **Exporting and Consolidating Filtered Data**
+
+
+
+# **Appendix 2: GLUE Framework Reference**
 
 ## User Guide
 
