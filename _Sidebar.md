@@ -21,7 +21,6 @@
 8. **[[Genotyping Tools]]**
 
 
-
 ## Expanding the Dataset
 
 1.  **[Background](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)**
@@ -35,14 +34,14 @@
 
 ## 1. Dataset Filtering
 
-1.  **Overview and Rationale**
-2.  **Data Acquisition from GenBank**
-3.  **Schema Design and Project Simplification**
-4.  **Batching and Resource Constraints**
-5.  **Iterative Metadata Normalization**
-6.  **Reference Set and Alignment Tree Build**
-7.  **Classification and Segment Recognition**
-8.  **Exporting and Consolidating Filtered Data**
+1.  **[[Overview and Rationale]]**
+2.  **[[Data Acquisition from GenBank]]**
+3.  **[[Schema Design]]**
+4.  **[[Batching Strategies]]**
+5.  **[[Iterative Metadata Normalization]]**
+6.  **[[Reference Set and MSA Tree]]**
+7.  **[[Classification and Segment Recognition]]**
+8.  **[[Additional processing]]**
 
 ## GLUE User Guide
 
