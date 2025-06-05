@@ -1,7 +1,5 @@
 > This page describes how influenza virus sequence data were retrieved from GenBank using GLUE's built-in functionality. These steps form the **entry point** for each dataset filtering project.
 
-* * * * *
-
 Overview
 --------
 
