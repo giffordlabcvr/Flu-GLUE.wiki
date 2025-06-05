@@ -29,12 +29,6 @@
 3.  **[[Use Case-Specific Expansions]]**
 4.  **[[Integrating User-Generated Data]]**
 
-## Usage
-
-1. **[Sequences](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Sequence-Manipulation)**
-2. **[Alignments](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Working-With-Alignments-in-GLUE)**
-3. **[Mutation Frequencies](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Mutation-Frequencies)**
-
 * * * * *
 
 # **Appendix 1: Dataset Filtering Projects**
