@@ -7,7 +7,7 @@
 3. **[[Requirements]]**
 4. **[Native Installation](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Native-Installation)**
 5. **[Docker Installation](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Docker-Installation)**
-6. **[Usage](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Usage-Overview)**
+6. **[Usage Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Usage-Overview)**
 
 ## Flu Core Project
 
