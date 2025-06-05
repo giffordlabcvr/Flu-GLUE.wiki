@@ -37,13 +37,12 @@ While the exact schema may vary slightly between species, the following componen
 | --- | --- |
 | `sequence` | Stores individual GenBank segment records; typically one per segment |
 | `source` | Groups sequences by import batch (e.g., by year or time range) |
-| `host` (or `iso_host`) | Captures the reported host of the isolate, normalized as needed |
-| `feature` / `reference` | Simplified definitions to enable segment recognition |
+| `iso_host` | Captures the reported host of the isolate, normalized as needed |
 | `segment` | Segment name or number (e.g., HA, NA, Segment 4) |
 | `gb_*` fields | Raw metadata parsed directly from GenBank XML (e.g., `gb_country`, `gb_collection_date`) |
 
 
-> Note: Some fields (e.g., `iso_host`, `iso_location`) are **flattened into the sequence object** initially, and de-duplicated later during compression.
+> Note: Some isolate-associated fields (e.g., `iso_host`, `iso_location`) are **flattened into the sequence table** initially, and de-duplicated later during compression.
 
 * * * * *
 
