@@ -1,7 +1,5 @@
 > This page describes the design principles behind the **minimal GLUE schemas** used in each filtering project. These schemas provide the structural foundation for importing, inspecting, and exporting GenBank data in a consistent and controlled manner.
 
-* * * * *
-
 Overview
 --------
 
