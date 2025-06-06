@@ -58,7 +58,7 @@ This option is best suited for advanced users, project developers, or anyone see
 
 -   [Usage Overview](Usage-Overview): Key functionality and workflows in the core project.
 
--   Filtered Isolate Databases: Datasets curated for IAV, IBV, ICV, and IDV.
+-   [[Filtered Isolate Databases]]: Datasets curated for IAV, IBV, ICV, and IDV.
 
 -   [Expanding the Dataset](Expansion-Background): Guide to adding new data, developing layers, and building your own custom workflows.
 
