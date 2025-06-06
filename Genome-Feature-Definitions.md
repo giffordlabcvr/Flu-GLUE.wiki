@@ -151,9 +151,15 @@
     -   **SUMOylation**: K219/K221
 -   **Mutations**: E55K, L90I, I123V, etc.
 
+
+* * * * *
+
 ### **NS3** (aa 1-194)
 
 -   **Mutation**: D125G (corresponds to nucleotide substitution)
+
+
+* * * * *
 
 ### **NEP** (aa 1-121)
 
