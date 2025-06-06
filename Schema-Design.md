@@ -3,7 +3,7 @@
 Overview
 --------
 
-Each filtering project (e.g., for IAV, IBV, ICV, IDV) defines its own **simplified GLUE schema**, duplicating some elements from the Flu-GLUE core project but tailored specifically for GenBank XML parsing and early-stage metadata normalization.
+Each filtering project (e.g., for IAV, IBV, ICV, IDV) defines its own **simplified GLUE schema**, duplicating some elements from the [Flu-GLUE core project schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions) but tailored specifically for GenBank XML parsing and early-stage metadata normalization.
 
 This separation allows filtering projects to remain:
 
