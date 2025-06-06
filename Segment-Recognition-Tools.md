@@ -6,6 +6,9 @@ The eight genome segments of influenza A virus (IAV) vary in length, gene conten
 
 Flu-GLUE achieves segment recognition using the `blastSequenceRecogniser` module, which compares input sequences to a curated set of reference sequences for each genome segment. This module performs a nucleotide BLAST search and categorizes the input based on match scores.
 
+
+* * * * *
+
 ## How It Works
 
 Each segment recogniser is configured with:
@@ -54,10 +57,16 @@ The module will report the most likely segment assignment along with BLAST stati
 
 -   Processing unannotated high-throughput data
 
+
+* * * * *
+
 Use in Filtering Projects
 -------------------------
 
 While this functionality is essential in the **filtering subprojects** used to build the core dataset, the recognisers have also been configured in the Flu Core Project to enable segment assignment on demand, particularly when working with user-supplied sequences.
+
+
+* * * * *
 
 Future Plans
 ------------
@@ -69,6 +78,9 @@ As the Flu-GLUE core project evolves, segment recognition will continue to be re
 -   Extend support to Influenza B, C, and D viruses
 
 -   Integrate more closely with clade assignment and genotyping tools
+
+
+* * * * *
 
 Related Topics
 --------------
