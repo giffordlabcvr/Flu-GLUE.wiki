@@ -1,5 +1,3 @@
-## Flu Core Project Overview
-
 **Flu-GLUE** is designed to be useful across a range of technical and analytical contexts --- from individual researchers exploring data interactively, to institutional teams embedding Flu-GLUE into larger surveillance or diagnostic platforms. This page outlines three main levels of usage, providing a conceptual map of how the system can be applied.
 
 * * * * *
