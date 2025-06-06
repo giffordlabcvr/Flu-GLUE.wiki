@@ -1,6 +1,4 @@
-# Expanding the Dataset
-
-## Background
+## Expanding the Dataset - Background
 
 The Flu-GLUE core project includes a curated dataset derived from public GenBank records, covering representative sequences from influenza A, B, C, and D viruses. These sequences have been processed to standardize segment annotations, metadata, and genomic features, ensuring high-quality reference alignments and consistent downstream analysis.
 
