@@ -82,19 +82,21 @@ Example: Host Normalization
 An excerpt from the `GenbankXmlPopulator` config might look like:
 
 ```
-<fieldName>iso_host</fieldName>\
-<convert>\
-  <fromValue>pig</fromValue>\
-  <toValue>Sus scrofa</toValue>\
-</convert>\
-<convert>\
-  <fromValue>bird</fromValue>\
-  <toValue>Aves</toValue>\
-</convert>\
-<convert>\
-  <fromValue>duck (wild)</fromValue>\
-  <toValue>Anas platyrhynchos</toValue>\
-</convert>
+<valueConverter>
+	<matchPattern>.*[mM]andarin [dD]uck.*</matchPattern>
+	<outputTemplate>Aix galericulata</outputTemplate>
+</valueConverter>
+			  
+<valueConverter>
+	<matchPattern>.*duck; Anas sp.*</matchPattern>
+	<matchPattern>.*Anas sp. (duck).*</matchPattern>
+	<matchPattern>.*Duck(Anas sp.).*</matchPattern>
+	<matchPattern>.*^[Dd]abbling [dD]uck$.*</matchPattern> 
+	<matchPattern>.*[dD]omesticated [dD]uck.*</matchPattern>
+	<matchPattern>.*Anas platyrhynchos x Anas acuta.*</matchPattern> 
+	<outputTemplate>Anas sp.</outputTemplate>
+</valueConverter>
+
 ```
 
 These rules ensure uniformity across all sequence entries in all batches.
