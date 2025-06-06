@@ -1,5 +1,3 @@
-# Reference Sequences
-
 Flu-GLUE uses a curated set of **reference sequences** to anchor genome feature definitions and provide a consistent coordinate system for sequence alignment, genotyping, and comparative analysis. These references are central to how Flu-GLUE organizes and interprets influenza virus genome data.
 
 ## Role of Reference Sequences
