@@ -1,5 +1,3 @@
-# Phylogenetic Reconstructions
-
 Flu-GLUE supports the generation of phylogenetic trees using **RAxML** via its internal module system. This functionality enables rapid and reproducible tree-building based on curated reference alignments or user-defined datasets.
 
 ## Tree Building with RAxML
