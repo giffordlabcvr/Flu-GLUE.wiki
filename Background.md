@@ -1,7 +1,5 @@
 ## Decentralized Networks for Sharing Influenza Data and Analysis Tools
 
-<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
-
 Flu-GLUE was developed to address the growing need for scalable, collaborative tools in influenza virus genomics. It is built on the GLUE framework to support flexible, reproducible analysis and data sharing.
 
 ### The Challenge of Centralization
