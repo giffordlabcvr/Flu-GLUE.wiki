@@ -1,16 +1,35 @@
-## Overview
+Flu-GLUE was developed to address the growing need for scalable, collaborative tools in influenza virus genomics. It is built on the GLUE framework to support flexible, reproducible analysis and data sharing.
 
-**Flu-GLUE** is a powerful, flexible, and open resource designed for the **comparative genomic analysis** of **influenza virus genomes**. The project is built using the **GLUE software framework** and aims to address key challenges in the use and interpretation of influenza genome data, which is critical for **pandemic prevention** and **influenza research**.
+### The Challenge of Centralization
 
-Flu-GLUE encompasses all four recognized influenza virus species: **influenza A virus (IAV)**, **influenza B virus (IBV)**, **influenza C virus (ICV)**, and **influenza D virus (IDV)**.
+Most global influenza genome resources---such as GISAID---operate on a **hub-and-spoke** model: a centralized database where users can contribute data, but with limited ability to modify tools, schema, or workflows. While these systems are powerful, they can create bottlenecks and limit transparency, collaboration, and reusability.
 
-Flu-GLUE promotes a **decentralized model** of data sharing, enabling researchers to directly share data, tools, and insights with each other. Flu-GLUE's decentralized approach fosters enhanced interaction, shared tool development, and distributed governance, accelerating discoveries and improving responses to influenza outbreaks.
+### A Decentralized Alternative
 
-* * * * *
+Flu-GLUE takes a fundamentally different approach. It is designed to operate in **decentralized networks**, where:
 
-## Flexible Deployment
+-   Researchers run **local GLUE instances**, either from Docker images or custom builds.
 
-Flu-GLUE is designed to be deployed in a variety of computational environments. It can be used as part of a **local analysis pipeline** or integrated into a **microservices architecture**, making it suitable for both **epidemiological research** and **basic research** settings. Its modular structure enables users to **customize and extend** the platform to meet specific project needs, whether by adding layers for specialized data or configuring the system to handle large-scale analyses.
+-   Project layers can be **version-controlled and shared via GitHub**, enabling traceability and collaboration.
 
+-   Tools, datasets, and schema can be adapted **without permission from a central authority**.
 
-* * * * *
+This design allows:
+
+-   **Direct collaboration** between users
+
+-   **Custom extensions** to support local research goals
+
+-   **Reproducible workflows** that reflect shared standards, not central gatekeeping
+
+### Implications for Users
+
+Users can:
+
+-   Choose to use Flu-GLUE as-is via Docker
+
+-   Extend the project for their own needs
+
+-   Share and reuse layers, datasets, and tools with collaborators
+
+Flu-GLUE is not just a tool---it's a **model** for how open, federated bioinformatics platforms can evolve.
