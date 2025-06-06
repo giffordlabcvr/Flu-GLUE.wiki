@@ -19,7 +19,7 @@
 6. **[[Genotyping Tools]]**
 7. **[[Alignment Tools]]**
 8. **[[Phylogenetic Reconstructions]]**
-9. **[[Mutation Profiling]]**
+9. **[[Mutation Frequencies]]**
 
 ## Expanding the Dataset
 
