@@ -18,7 +18,7 @@ Each phylogeny generation command typically specifies:
 
 Below is an illustrative example for generating phylogenies in other GLUE-based projects. In Flu-GLUE, similar steps can be followed using appropriate alignments and column selectors.
 
-```bash
+```
 # Build a nucleotide phylogeny
 generate nucleotide phylogeny ALIGNMENT_NAME \
   -s myColumnSelector_Nuc \
@@ -28,6 +28,7 @@ generate nucleotide phylogeny ALIGNMENT_NAME \
 generate amino-acid phylogeny ALIGNMENT_NAME \
   -s myColumnSelector_AA \
   -a -o results/my_tree_aa.tree NEWICK_BOOTSTRAPS
+```
 
 Use Cases in Flu-GLUE
 ---------------------
