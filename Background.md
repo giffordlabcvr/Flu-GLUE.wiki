@@ -6,7 +6,7 @@ Flu-GLUE was developed to address the growing need for scalable, collaborative t
 
 ### The Challenge of Centralization
 
-Most global influenza genome resources---such as GISAID---operate on a **hub-and-spoke** model: a centralized database where users can contribute data, but with limited ability to modify tools, schema, or workflows. While these systems are powerful, they can create bottlenecks and limit transparency, collaboration, and reusability.
+Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. While this model has many advantages, its downside is that it restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
 
 ### A Decentralized Alternative
 
