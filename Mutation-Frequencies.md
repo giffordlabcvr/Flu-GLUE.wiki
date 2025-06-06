@@ -1,5 +1,3 @@
-# Mutation Frequencies
-
 Flu-GLUE can compute the frequency distribution of amino acids at specific positions within coding features of influenza virus proteins. This enables exploration of sequence conservation, functional constraint, and mutation hotspots across large datasets.
 
 ## Example: Calculating Frequencies at a Specific Site
