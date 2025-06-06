@@ -20,16 +20,6 @@
 
 -   **Extensible Resource:** The core Flu-GLUE project can be extended with additional layers, openly available via GitHub, enabling customized analyses and further project-specific developments.
 
-## Decentralized Networks for Sharing Influenza Data and Analysis Tools
-
-<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
-
-Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. While this model has many advantages, its downside is that it restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
-
-**Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**.
-
-By enabling collaboration within a **distributed network**, Flu-GLUE aims to foster  **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
-
 
 ## Getting Started
 
