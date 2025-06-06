@@ -68,25 +68,12 @@ While this functionality is essential in the **filtering subprojects** used to b
 
 * * * * *
 
-Future Plans
-------------
-
-As the Flu-GLUE core project evolves, segment recognition will continue to be refined to:
-
--   Improve accuracy for divergent or reassorted sequences
-
--   Extend support to Influenza B, C, and D viruses
-
--   Integrate more closely with clade assignment and genotyping tools
-
-
-* * * * *
 
 Related Topics
 --------------
 
--   Reference Sequences
--   Filtering Process
--   Genotyping Tools
+-   [[Reference Sequences]]
+-   [[Filtering Process]]
+-   [[Genotyping Tools]]
 
 * * * * *
