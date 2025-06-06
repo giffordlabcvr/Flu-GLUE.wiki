@@ -1,3 +1,7 @@
+## Decentralized Networks for Sharing Influenza Data and Analysis Tools
+
+<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
+
 Flu-GLUE was developed to address the growing need for scalable, collaborative tools in influenza virus genomics. It is built on the GLUE framework to support flexible, reproducible analysis and data sharing.
 
 ### The Challenge of Centralization
@@ -32,17 +36,9 @@ Users can:
 
 -   Share and reuse layers, datasets, and tools with collaborators
 
-Flu-GLUE is not just a tool---it's a **model** for how open, federated bioinformatics platforms can evolve.
+By enabling collaboration within a **distributed network**, Flu-GLUE aims to foster  **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
 
 * * * * *
 
-## Decentralized Networks for Sharing Influenza Data and Analysis Tools
 
-<img src="images/decentralised-blue.png" align="right" alt="" width="250"/>
-
-Traditional approaches to influenza genome data analysis often rely on **centralized repositories**, which follow a **'hub-and-spoke' model**. While this model has many advantages, its downside is that it restricts collaboration, scalability, and the reproducibility of data analysis, as researchers and public health professionals tend to work in silos. This fragmentation can limit the sharing of resources and prevent researchers from fully benefiting from each other's work.
-
-**Flu-GLUE** aims to addresses these issues by offering a **decentralized, customizable platform** that allows users to **build and share localized resources**.
-
-By enabling collaboration within a **distributed network**, Flu-GLUE aims to foster  **user-driven communities** that develop shared computational tools and standards. This **decentralized governance model** promotes **direct interaction** between users, enabling shared tool development and data refinement, and facilitating a dynamic approach to addressing influenza research challenges.
  
