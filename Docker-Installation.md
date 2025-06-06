@@ -103,7 +103,47 @@ Hints & Tips for Using Docker-Based GLUE
 
 To reduce verbosity in the shell:
 
+```
+GLUE> console set log-level INFO
+```
+
+### Using a Custom Working Directory
+
+Override the default working directory using `--workdir`. Example:
+
+```
+docker run --rm -it --name gluetools \
+  --volume /path/to/flu:/opt/flu \
+  --workdir /opt/flu \
+  --link gluetools-mysql \
+  cvrbioinformatics/gluetools:latest
 
 ```
 
+This sets your GLUE session to operate within `/opt/flu`.
+
+* * * * *
+
+### Using Host Preferences and History
+
+To use `.gluerc` and `.glue_history` from your host system:
+
 ```
+--volume /home/username:/home/username
+```
+
+This ensures command history and preferences persist between sessions.
+
+* * * * *
+
+### Restarting After Reboot
+
+If your computer restarts, the container will stop. To restart it:
+
+```
+docker start gluetools-mysql
+```
+
+> ⚠️ This only works if the container still exists. If you remove it with `docker rm`, all stored data will be lost.
+
+* * * * *
