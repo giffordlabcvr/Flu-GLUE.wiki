@@ -1,4 +1,4 @@
-# Flu-GLUE
+# Flu-GLUE Documentation
 
 ## Overview & Installation
 
