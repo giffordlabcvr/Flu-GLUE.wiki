@@ -63,6 +63,8 @@ This configuration uses a two-stage approach:
 - **Codon-aware alignment** of the PB2 coding region.
 - **Nucleotide-level alignment** of non-coding or flanking regions.
 
+The results from both stages are **merged** to create a comprehensive alignment.
+
 ## Available Aligners
 
 Codon-aware aligners are available for all genome segments and across all supported influenza species (IAV, IBV, ICV, IDV). For example:
@@ -76,8 +78,9 @@ Codon-aware aligners are available for all genome segments and across all suppor
 Each aligner:
 
 - Is configured to use the correct gene annotation (`featureName`).
-- Performs alignment only in coding regions, preserving reading frame.
-- Includes fallback to nucleotide alignment where appropriate.
+- Performs alignment in **coding regions** using codon-aware BLAST.
+- Performs alignment in **non-coding regions** at the nucleotide level.
+- Merges both alignments into a single, comprehensive result.
 
 ## Choosing the Right Aligner
 
