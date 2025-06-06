@@ -73,9 +73,8 @@ The reference sequences underpin several major Flu-GLUE capabilities:
 
 ## Related Topics
 
--   Genome Feature Definitions
--   Segment Recognition
--   Genotyping Tools
--   Mutation Profiling
+-   [[Genome Feature Definitions]]
+-   [[Segment Recognition]]
+-   [[Genotyping Tools]]
 
 * * * * *
