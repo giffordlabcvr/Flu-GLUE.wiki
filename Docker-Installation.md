@@ -27,7 +27,56 @@ Ensure Docker is installed on your system. Follow the instructions here:\
 Pull the database image:
 
 ```
+docker pull cvrbioinformatics/gluetools-mysql:latest
+```
+
+Start a container running in the background:
+
+```
+docker run --detach --name gluetools-mysql cvrbioinformatics/gluetools-mysql:latest
 
 ```
 
+> ℹ️ The `gluetools-mysql` container provides persistent storage for GLUE projects and runs as a daemon.
+
+* * * * *
+
+### 3\. Install the Flu-GLUE Project
+
+Load the Flu-GLUE dataset into the running database container:
+
+```
+docker exec gluetools-mysql installGlueProject.sh flu_glue
+```
+
+This installs the latest Flu-GLUE database from GitHub:
+
+```
+https://github.com/giffordlabcvr/Flu-GLUE/raw/refs/heads/main/flu_glue.sql.gz
+```
+
+### 4\. Start a GLUE Shell Session
+
+Pull the interactive shell image:
+
+
+
+```
+
+```
+
+
+
+
+```
+
+```
+
+
+
+
+
+```
+
+```
 
