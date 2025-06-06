@@ -59,24 +59,51 @@ https://github.com/giffordlabcvr/Flu-GLUE/raw/refs/heads/main/flu_glue.sql.gz
 
 Pull the interactive shell image:
 
+```
+docker pull cvrbioinformatics/gluetools:latest
+```
+Run the GLUE shell, linked to the database container:
+
+```
+docker run --rm -it --name gluetools --link gluetools-mysql cvrbioinformatics/gluetools:latest
+```
+
+You should enter the GLUE interactive console:
+
+```
+GLUE Version 1.1.113
+...
+GLUE>
+
+```
+List installed projects:
+
+```
+GLUE> list project
+```
+
+Expected output:
+
+```
++===========+===============================================+
+| name      | description                                   |
++===========+===============================================+
+| flu_glue  | Core GLUE project for influenza viruses       |
++===========+===============================================+
+Projects found: 1
+
+```
+
+* * * * *
+
+Hints & Tips for Using Docker-Based GLUE
+----------------------------------------
+
+### Adjusting Console Log Level
+
+To reduce verbosity in the shell:
 
 
 ```
 
 ```
-
-
-
-
-```
-
-```
-
-
-
-
-
-```
-
-```
-
