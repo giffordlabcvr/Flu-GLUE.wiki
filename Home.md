@@ -35,14 +35,44 @@ By enabling collaboration within a **distributed network**, Flu-GLUE aims to fos
 
 ## Getting Started
 
-To begin using Flu-GLUE for comparative genomic analysis of influenza viruses, follow these steps:
+Flu-GLUE can be used in two ways: either **as-is** via a prebuilt database (recommended for most users), or as a **customizable development project** you can build and adapt locally.
 
-1.  **Install GLUE:** First, install the GLUE software framework. You can either opt for a native installation or use Docker, depending on your system setup.
+### Option 1: Quick Start with Docker
 
-2.  **Download and Install the Flu-GLUE Core Project:** Flu-GLUE can be installed as a prebuilt database for rapid setup, or it can be built from scratch through a local project build process for more customization.
+The **simplest and fastest way** to get started is to use the Docker-based version of Flu-GLUE.
 
-3.  **Extend the Project as Required:** The Flu-GLUE repository contains an isolate-oriented database of influenza virus sequences. All sequences and isolates have been preprocessed to validate and standardize metadata, recognize segments and perform genotyping. The isolate database can be used to selectively import publicly available sequences into your Flu-GLUE instance.
+1.  **Install Docker** on your system (see [Docker Installation](Docker-Installation) for details).
 
-By following these steps, you can leverage Flu-GLUE to conduct comprehensive comparative genomic analyses of influenza viruses, benefiting from a collaborative, decentralized approach to data and tool sharing in the field of influenza genomics.
+2.  **Install the Flu-GLUE Docker project**, which includes a prebuilt core database and access to common tools like RAxML and MAFFT.
+
+3.  **Launch an interactive GLUE session** from which you can explore the data and perform analyses such as genotyping, mutation profiling, and phylogenetic tree reconstruction.
+
+See the **[Docker Installation](Docker-Installation)** and **[Usage Overview](Usage-Overview)** pages for full instructions.
+
+* * * * *
+
+### Option 2: Custom Project Development (Advanced)
+
+If you're interested in building or extending the Flu-GLUE core project---for example, to integrate your own datasets or modify project logic---follow the native installation route:
+
+1.  **Install GLUE** natively, including Java, MySQL, and other dependencies.
+
+2.  **Clone the Flu-GLUE GitHub repository** and build the project locally.
+
+3.  Optionally, install one of the curated **filtered isolate datasets** to populate your project with preprocessed influenza sequence data (see Filtered Isolate Databases).
+
+This option is best suited for advanced users, project developers, or anyone seeking full customization.
+
+* * * * *
+
+🛠 Additional Resources
+-----------------------
+
+-   [Usage Overview](Usage-Overview): Key functionality and workflows in the core project.
+
+-   Filtered Isolate Databases: Datasets curated for IAV, IBV, ICV, and IDV.
+
+-   [Expanding the Dataset](Expansion-Background): Guide to adding new data, developing layers, and building your own custom workflows.
+
 
 * * * * *
