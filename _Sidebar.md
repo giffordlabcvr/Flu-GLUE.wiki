@@ -13,13 +13,13 @@
 
 1. **[Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Core-Project-Overview)**
 2. **[Database Schema](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)**
-3. **[[Genome Features]]**
+3. **[[Genome Feature Definitions]]**
 4. **[[Sequence Data]]**
-5. **[Alignment Tree](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Alignment-Tree-in-Flu-GLUE)**
-6. **[[Phylogenetic Trees]]**
-7. **[[Segment Recognition]]**
-8. **[[Genotyping Tools]]**
-
+5. **[[Segment Recognition Tools]]**
+6. **[[Genotyping Tools]]**
+7. **[[Alignment Tools]]**
+8. **[[Phylogenetic Reconstructions]]**
+9. **[[Mutation Profiling]]**
 
 ## Expanding the Dataset
 
