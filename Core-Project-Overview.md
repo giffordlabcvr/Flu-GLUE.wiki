@@ -1,77 +1,114 @@
-**Flu-GLUE** is designed to be useful across a range of technical and analytical contexts --- from individual researchers exploring data interactively, to institutional teams embedding Flu-GLUE into larger surveillance or diagnostic platforms. This page outlines three main levels of usage, providing a conceptual map of how the system can be applied.
+The **Flu Core Project** is the foundation of the Flu-GLUE resource. It provides a curated, structured dataset that supports comparative genomic analysis of all four recognized **influenza virus species**:
+
+-   **Influenza A virus (IAV)**
+
+-   **Influenza B virus (IBV)**
+
+-   **Influenza C virus (ICV)**
+
+-   **Influenza D virus (IDV)**
+
+This core project includes all the elements required to explore influenza virus genomes using the GLUE framework --- reference sequences, feature annotations, alignments, and pre-configured modules --- and can be used directly or extended to support custom analyses and data integrations.
 
 * * * * *
 
-Level 1: Interactive Use via the GLUE Command Layer
----------------------------------------------------
+Purpose and Scope
+-----------------
 
-At this level, users interact directly with the Flu-GLUE database using GLUE's powerful **command-line interface (CLI)**. This mode is well-suited for:
+The Flu Core Project is designed to:
 
--   **Browsing and querying** influenza virus sequence data
+-   Serve as a **stable, pre-built resource** for immediate influenza virus analysis
 
--   **Filtering** sequences and alignment members by metadata or genome coverage
+-   Provide a **standardized foundation** for tools like genotyping, mutation profiling, and segment recognition
 
--   **Performing genotyping** using Maximum Likelihood Clade Assignment (MLCA)
+-   Support extension through **filtered isolate databases** and **user-driven customization**
 
--   **Profiling mutations** in protein-coding regions
-
--   **Inspecting multiple sequence alignments** and reference annotations
-
--   **Exporting results** in standard formats
-
-This mode emphasizes **transparency and exploratory analysis**, allowing researchers to craft precise queries and leverage the curated genomic context embedded within Flu-GLUE.
-
-> To get started, launch an interactive session using either a native or Docker-based installation (see [Installation](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Docker-Installation)).
+-   Promote **decentralized collaboration** by offering a self-contained dataset that can be cloned, modified, and re-shared
 
 * * * * *
 
-Level 2: Custom Analysis and Automation via Scripting
------------------------------------------------------
+Included Data and Structures
+----------------------------
 
-For users who want to go beyond interactive exploration, GLUE provides a **JavaScript-based scripting layer** that enables:
+The core project includes:
 
--   **Custom workflows**, such as batch classification, isolate filtering, or sequence selection
+-   🧬 **Standardized genome feature definitions** for all eight segments across all four virus species
 
--   **Custom outputs**, including export of alignment slices, variant reports, and derived metadata
+-   🧪 **Reference sequences** representing known diversity for each segment
 
--   **Project extensions**, such as new fields, modules, or data processing logic tailored to specific research goals
+-   🧭 **Reference-constrained multiple sequence alignments (MSAs)** for several segments
 
--   **Automation**, allowing repeatable processing of new data sets
+-   📦 **Isolate records** with curated metadata for selected strains
 
-Scripts are often tied to **GLUE modules** via XML configuration, allowing parameters to be passed in from the command line or invoked via web services. These tools form the basis for building **bespoke analysis pipelines** within the Flu-GLUE environment.
+-   🧱 A custom **schema extension** to support influenza-specific fields and concepts\
+    → See: [Database Schema Extensions](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)
 
-> For examples, see `scripts/` and `modules/` directories within the Flu-GLUE repository.
-
-* * * * *
-
-Level 3: Integration into Broader Systems and Workflows
--------------------------------------------------------
-
-At the highest level, Flu-GLUE can be deployed as part of a **larger platform or microservices architecture**, supporting operational, clinical, or public health applications.
-
-Use cases at this level include:
-
--   **Automated surveillance pipelines**, continuously analyzing new influenza sequences
-
--   **Clinical support tools**, providing real-time resistance prediction or lineage assignment
-
--   **Web-based portals**, exposing Flu-GLUE functionality through graphical or programmatic interfaces
-
--   **Containerized deployments**, enabling scalable and portable solutions using Docker or orchestration tools
-
-In this model, Flu-GLUE operates as a **modular engine**, exposed through standardized interfaces and interacting with other components such as databases, visualization platforms, and workflow managers.
-
-> This architecture supports fully **reproducible and extensible pipelines**, with Flu-GLUE at the core of viral genomics workflows.
+These structures provide a framework for analyzing sequence variation, assigning genotypes, and comparing virus evolution across segments and species.
 
 * * * * *
 
-Summary
--------
+Preconfigured Tools and Modules
+-------------------------------
 
-| Level | Mode of Use | Primary Audience | Key Capabilities |
-| --- | --- | --- | --- |
-| 1\. Interactive Use | GLUE CLI | Researchers, analysts | Manual exploration, querying, genotyping, profiling |
-| 2\. Custom Scripts | JavaScript + Modules | Bioinformaticians | Automation, extension, custom logic |
-| 3\. System Integration | Services / Pipelines | Developers, public health teams | Infrastructure integration, scalable workflows |
+The Flu Core Project comes with several pre-built tools, ready for use:
+
+-   ✅ **Genotyping via MLCA** (maximum likelihood clade assignment)
+
+    -   Fully implemented for **IBV**, **ICV**, and **IDV**
+
+    -   Planned for **IAV** (segments 4 and 6 are priorities)
+
+-   🔍 **Segment recognition** for assigning sequences to genome segments
+
+-   📊 **Mutation profiling** tools for selected segments and virus types
+
+-   📤 Modules for **sequence export**, **alignment slicing**, and **variation tracking**
+
+→ See the [Genotyping Tools](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Genotyping-Tools) and [Mutation Profiling](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Mutation-Profiling) pages for more.
 
 * * * * *
+
+Intended Use Cases
+------------------
+
+The core project is designed for:
+
+-   🧬 **Researchers** investigating genome evolution, constraint, and genotype-phenotype relationships
+
+-   🧑‍🔬 **Public health analysts** developing local surveillance or outbreak tracking pipelines
+
+-   🧑‍💻 **Tool developers** extending GLUE with new scripts, datasets, and workflows
+
+Users can:
+
+-   Use the project **as-is** for small-scale comparative studies
+
+-   Extend it with additional sequences or metadata
+
+-   Integrate it into broader platforms via Docker or scripting interfaces
+
+* * * * *
+
+Relationship to Filtering Projects
+----------------------------------
+
+The **core project** includes only a small, curated reference set. It is designed to be extended by:
+
+-   Filtered isolate databases derived from **GenBank** (see: [Filtered Isolate Databases](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Filtered-Isolate-Databases))
+
+-   Project-specific layers (e.g. for surveillance, outbreak analysis, or drug resistance)
+
+This separation ensures that **public data ingestion** and **quality control** are modular and reproducible, while the core remains **stable and well-documented**.
+
+* * * * *
+
+Where to Go Next
+----------------
+
+-   🚀 **Getting started with exploration**? → [Usage Overview](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Usage-Overview)
+
+-   🔧 **Want to add sequences?** → [Expanding the Dataset](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Expansion-Background)
+
+-   🧠 **Learn how data is structured** → [Database Schema Extensions](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Database-Schema-Extensions)
+
+-   🧬 **Run genotyping or profiling** → [Genotyping Tools](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Genotyping-Tools) | [Mutation Profiling](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Mutation-Profiling)
