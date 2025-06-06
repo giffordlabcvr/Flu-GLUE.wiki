@@ -1,6 +1,3 @@
-Docker Installation for Flu-GLUE
-================================
-
 How Docker-Based GLUE Works
 ---------------------------
 
