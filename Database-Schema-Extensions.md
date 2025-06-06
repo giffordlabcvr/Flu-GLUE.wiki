@@ -1,84 +1,100 @@
-**Flu-GLUE** extends GLUE's [**core schema**](https://github.com/giffordlabcvr/Flu-GLUE/wiki/Project-Data-Model) through the incorporation of additional fields in the sequence table, as well as several custom tables.
+Database Schema Extensions
+==========================
 
-Schema extensions for **Flu-GLUE** are defined in **[this project build file](https://github.com/giffordlabcvr/Flu-GLUE/blob/main/glue/build/core/fluSchemaExtensions.glue)**.
+The Flu-GLUE project extends the core GLUE schema to support rich, isolate-oriented metadata and standardized sequence information. These extensions enable nuanced querying, analysis, and data curation tailored to influenza virus genomes.
 
-## Fields added to 'sequence' table
-
-| Parameter               | Type      | Definition                                                            |
-|-------------------------|-----------|-----------------------------------------------------------------------|
-| _full_name_              | VARCHAR   | Full name of the virus this sequence is derived from                   |
-| _gb_primary_accession_   | VARCHAR   | Primary GenBank accession number                                       |
-| _gb_accession_version_   | VARCHAR   | GenBank accession number with version                                  |
-| _gb_create_date_         | DATE      | GenBank creation date of the sequence                                  |
-| _gb_update_date_         | DATE      | Date of the most recent GenBank update                                 |
-| _length_                 | INTEGER   | Length of the sequence                                                 |
-| _pubmed_id_              | VARCHAR   | PubMed ID of the manuscript associated with this sequence              |
-| _species_                | VARCHAR   | Virus species                                                         |
-| _gb_segment_             | INTEGER   | GenBank segment number                                                 |
-| _rec_segment_            | VARCHAR   | Recognized segment, as assigned in Flu-GLUE                            |
-| _rec_subtype_            | VARCHAR   | Recognized subtype specific to the segment                             |
-| _variation_present_      | BOOLEAN   | Indicates if variations are present in the sequence                    |
-
-## Fields included in 'isolate' table
-
-The *isolate* table is linked to the main 'sequence' table via the sequence ID field. It contains information related to viral isolates, such as the species sampled, date, and location of sample.
-
-| Parameter               | Type      | Definition                                                            |
-|-------------------------|-----------|-----------------------------------------------------------------------|
-| _isolate_id_            | VARCHAR   | Identifier for the virus isolate                                       |
-| _iso_host_              | VARCHAR   | Scientific name of the host from which the virus was isolated          |
-| _iso_source_            | VARCHAR   | Source material from which the isolate was obtained                    |
-| _iso_country_           | VARCHAR   | Country where the virus was isolated                                   |
-| _iso_region_            | VARCHAR   | Region within the country where the virus was isolated                 |
-| _iso_year_              | INTEGER   | Year when the virus was isolated                                       |
-| _iso_month_             | VARCHAR   | Month when the virus was isolated                                      |
-| _iso_day_               | INTEGER   | Day when the virus was isolated                                        |
-| _lab_host_              | VARCHAR   | Laboratory host used for propagation                                   |
-| _cg_subtype_            | VARCHAR   | Subtype determined by computational genotyping                         |
-| _gb_subtype_            | VARCHAR   | Subtype assigned in GenBank                                            |
-| _complete_genome_       | BOOLEAN   | Indicates if the isolate contains a complete genome                    |
-
-## Fields included in 'flu_replacement' table
-
-The *flu_replacement* table contains data on amino acid replacements. Each row represents a specific replacement, along with its biochemical properties.
-
-| Parameter                     | Type      | Definition                                                            |
-|-------------------------------|-----------|-----------------------------------------------------------------------|
-| _display_name_                 | VARCHAR   | Display name of the amino acid replacement                             |
-| _codon_label_                  | VARCHAR   | Codon label (position) where the replacement occurs                    |
-| _codon_label_int_              | INTEGER   | Codon position as an integer                                           |
-| _reference_aa_                 | VARCHAR   | Reference amino acid                                                   |
-| _reference_nt_                 | INTEGER   | Nucleotide position corresponding to the codon                         |
-| _replacement_aa_               | VARCHAR   | Amino acid after the replacement                                       |
-| _num_seqs_                     | INTEGER   | Number of sequences containing the replacement                         |
-| _radical_hanada_category_i_    | BOOLEAN   | Hanada classification category I (true if radical)                     |
-| _radical_hanada_category_ii_   | BOOLEAN   | Hanada classification category II (true if radical)                    |
-| _radical_hanada_category_iii_  | BOOLEAN   | Hanada classification category III (true if radical)                   |
-| _grantham_distance_double_     | DOUBLE    | Grantham distance between the reference and replacement amino acids     |
-| _grantham_distance_int_        | INTEGER   | Grantham distance as an integer                                        |
-| _miyata_distance_              | DOUBLE    | Miyata biochemical distance between the amino acids                    |
-| _parent_feature_               | VARCHAR   | Parent feature where the replacement is located                        |
-| _parent_codon_label_           | VARCHAR   | Codon label of the parent feature                                      |
-
-## Fields included in 'host' table
-
-The *host* table stores information about the host organisms from which the influenza viruses were isolated.
-
-| Parameter               | Type      | Definition                                                            |
-|-------------------------|-----------|-----------------------------------------------------------------------|
-| _taxon_name_            | VARCHAR   | Scientific taxon name of the host                                      |
-| _taxonomic_level_       | VARCHAR   | Taxonomic level (e.g., species, genus)                                 |
-| _common_name_           | VARCHAR   | Common name of the host                                                |
-
-## Links between tables
-
-Flu-GLUE extends the core schema by linking several tables to represent relationships between sequences, isolates, hosts, and amino acid replacements:
-
-| Link                      | From Table            | To Table                    | Type         |
-|---------------------------|-----------------------|-----------------------------|--------------|
-| _variation_               | `sequence`            | `flu_replacement_sequence`   | ONE_TO_MANY  |
-| _flu_replacement_sequence_ | `flu_replacement`     | `flu_replacement_sequence`   | ONE_TO_MANY  |
-| _isolate_                 | `isolate`             | `sequence`                   | ONE_TO_MANY  |
-| _host_                    | `isolate`             | `host`                       | ONE_TO_ONE   |
+This page provides an overview of the schema extensions implemented in the Flu-GLUE core project.
 
 * * * * *
+
+Overview of Custom Tables
+-------------------------
+
+### `isolate`
+
+The `isolate` table represents virus isolates and stores key contextual metadata associated with them. Each isolate may be associated with multiple sequences, corresponding to different segments or sequencing efforts.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `isolate_id` | `VARCHAR` | Unique identifier for the isolate |
+| `iso_host` | `VARCHAR` | Host species (as free text; taxonomic linkage not yet implemented) |
+| `iso_source` | `VARCHAR` | Description of the biological sample or material |
+| `iso_country` | `VARCHAR` | Country of sampling |
+| `iso_region` | `VARCHAR` | Broader geographical region (e.g. continent or WHO region) |
+| `iso_year` | `INTEGER` | Year of sample collection |
+| `iso_month` | `VARCHAR` | Month of sample collection (string-based to handle partial dates) |
+| `iso_day` | `INTEGER` | Day of sample collection |
+| `lab_host` | `VARCHAR` | Laboratory host if passaging occurred |
+| `cg_subtype` | `VARCHAR` | Consensus genotype-level subtype assignment |
+| `gb_subtype` | `VARCHAR` | Subtype as annotated in the GenBank record |
+| `complete_genome` | `BOOLEAN` | True if all 8 segments are represented by complete sequences |
+
+
+Extensions to Existing Tables
+-----------------------------
+
+### `sequence`
+
+Additional fields in the `sequence` table capture metadata extracted from GenBank records and annotations derived during preprocessing.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `full_name` | `VARCHAR` | Full definition line from GenBank |
+| `gb_primary_accession` | `VARCHAR` | Primary GenBank accession |
+| `gb_accession_version` | `VARCHAR` | Full GenBank accession.version string |
+| `gb_create_date` | `DATE` | Date the GenBank record was created |
+| `gb_update_date` | `DATE` | Date the GenBank record was last updated |
+| `length` | `INTEGER` | Nucleotide sequence length |
+| `pubmed_id` | `VARCHAR` | Linked PubMed ID, if available |
+| `species` | `VARCHAR` | Influenza virus species (e.g. IAV, IBV, ICV, IDV) |
+| `gb_segment` | `INTEGER` | Segment number according to GenBank |
+| `rec_segment` | `VARCHAR` | Inferred segment identity (e.g. "4" for HA), assigned during cleanup |
+| `rec_subtype` | `VARCHAR` | Inferred subtype relevant to this segment (e.g. H1, N1, etc.) |
+| `variation_present` | `BOOLEAN` | True if sequence carries known amino acid variation sites |
+
+
+### `alignment`
+
+The alignment table includes additional fields supporting downstream analyses such as genotyping and phylogenetics.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `clade_category` | `VARCHAR` | Category label for clade assignments (e.g. `HA_SUBTYPE`, `NA_SUBTYPE`) |
+| `phylogeny` | `CLOB` | Serialized Newick tree string for constrained alignments |
+
+
+### `member_floc_note`
+
+The `member_floc_note` table extension allows per-member annotation of coding feature coverage in constrained alignments.
+
+| Field | Type | Description |
+| --- | --- | --- |
+| `ref_nt_coverage_pct` | `DOUBLE` | Percentage of the reference coding region covered in this sequence |
+
+
+Linkages Between Tables
+-----------------------
+
+To support isolate-level views and downstream querying, the following relationships are established:
+
+-   `isolate` ↔ `sequence`: One-to-many --- a single isolate can be linked to multiple segment sequences.
+
+-   `sequence` ↔ `flu_replacement_sequence`: One-to-many --- tracks linkage between sequences and identified amino acid changes (defined in extension layers).
+
+-   `alignment` ↔ `sequence`: One-to-many --- allows sequences to be linked to specific alignments (native GLUE functionality).
+
+* * * * *
+
+Rationale
+---------
+
+These schema extensions were designed to:
+
+-   **Enable isolate-oriented analysis**, grouping sequences by viral isolate with rich contextual metadata.
+
+-   **Support curation workflows**, by making all relevant GenBank metadata directly queryable.
+
+-   **Facilitate flexible and automated genotyping**, through segment-specific subtype fields and clade categorization.
+
+-   **Bridge between raw sequence data and comparative analyses**, such as phylogenetics or variation profiling.
+
