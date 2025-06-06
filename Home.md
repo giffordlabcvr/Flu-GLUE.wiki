@@ -1,10 +1,10 @@
 ## Welcome to the Flu-GLUE User Guide!
 
-<img src="images/glue-logo.png" align="right" alt="" width="240" />
-
-**Flu-GLUE** is a powerful, flexible, and open resource for the comparative genomic analysis of influenza virus genomes. Built on the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software frameworkFlu-GLUE supports all four recognized influenza species (IAV, IBV, ICV, IDV) and addresses key challenges in genome data use---critical for both influenza research and pandemic prevention.
+**Flu-GLUE** is a powerful, flexible, and open resource for the comparative genomic analysis of influenza virus genomes. Built on the **[GLUE](https://github.com/giffordlabcvr/gluetools)** software framework, **Flu-GLUE** supports all four recognized influenza species (IAV, IBV, ICV, IDV) and addresses key challenges in genome data use---critical for both influenza research and pandemic prevention.
 
 ## Key Features
+
+<img src="images/glue-logo.png" align="right" alt="" width="240" />
 
 -   **Comprehensive Database:** Flu-GLUE integrates influenza genome feature definitions, genome-length reference sequences, multiple sequence alignments, and standardized metadata for all major influenza lineages (IAV, IBV, ICV, IDV).
 
