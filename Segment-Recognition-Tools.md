@@ -1,5 +1,3 @@
-# Segment Recognition Tools
-
 Flu-GLUE includes automated tools to recognize and assign influenza virus sequences to specific genome segments. These tools are built using GLUE's flexible module system and configured to detect segment identity based on sequence similarity.
 
 ## Overview
