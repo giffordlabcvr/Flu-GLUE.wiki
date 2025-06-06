@@ -1,6 +1,3 @@
-Database Schema Extensions
-==========================
-
 The Flu-GLUE project extends the core GLUE schema to support rich, isolate-oriented metadata and standardized sequence information. These extensions enable nuanced querying, analysis, and data curation tailored to influenza virus genomes.
 
 This page provides an overview of the schema extensions implemented in the Flu-GLUE core project.
@@ -98,3 +95,4 @@ These schema extensions were designed to:
 
 -   **Bridge between raw sequence data and comparative analyses**, such as phylogenetics or variation profiling.
 
+* * * * *
