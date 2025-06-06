@@ -12,10 +12,15 @@
 -   **Interactions**:
     -   PB2 and NP interaction: D605, V606 (627 domain)
 
+* * * * *
+
 ### **PB2-S1** (aa 1-510)
 
 -   **Notable Feature**: Encodes first 495 aa of PB2; the rest via +1 S1 ORF
 -   **Splice Site**: Conserved in human H1N1, not in swine-derived H1N1 or H3N2
+
+
+* * * * *
 
 ### **PB1-F2** (aa 1-101)
 
@@ -30,6 +35,9 @@
 -   **Pathogenesis**:
     -   Key variants: N66S, L62, R75, R79, L82, I68, L69, V70
 
+
+* * * * *
+
 ### **PA** (aa 1-716)
 
 -   **Structural Domains**:
@@ -41,6 +49,9 @@
     -   V100P, P224S, N321K, I330V, R362K
 -   **Conserved residues**: K328, E410, K461, E524, K536, K539, R566, N696
 
+
+* * * * *
+
 ### **PA-X** (aa 1-252)
 
 -   **Frameshift Motif**: UCC UUU C*GU C
@@ -48,6 +59,9 @@
 -   **Functional Regions**:
     -   C-terminal region: aa 192-252
     -   Residues critical for suppression of host gene expression: aa 233-252
+
+
+* * * * *
 
 ### **HA** (aa 1-565)
 
@@ -65,6 +79,10 @@
     -   Palmitolyation: C554, C561, C564
     -   Phosphorylation: T358
 
+
+* * * * *
+
+
 ### **NP** (aa 1-498)
 
 -   **Domains/Motifs**:
@@ -79,6 +97,10 @@
     -   **Ubiquitination**: K184, K227, K273
 -   **Virulence-Linked Residues**: A286, T347 (affect virulence in mice)
 
+
+* * * * *
+
+
 ### **NA** (aa 1-454)
 
 -   **Subtypes**: 9 subtypes (Group 1: N1, N4, N5, etc.; Group 2: N2, N3, etc.)
@@ -91,12 +113,18 @@
     -   **Phosphorylation**: S160/S164/S166
 -   **Resistance Mutation**: N294S (oseltamivir resistance in H5N1)
 
+
+* * * * *
+
 ### **M1** (aa 1-252)
 
 -   **Conserved residues**: R76, R77, R78
 -   **Post-translational Modifications**:
     -   **SUMOylation**: K242
     -   **Phosphorylation**: S2/T5, T9/Y10, T37, etc.
+
+
+* * * * *
 
 ### **M2** (aa 1-97)
 
@@ -105,6 +133,9 @@
     -   **Palmitolyation**: C50
     -   **Phosphorylation**: S64/T65, S82, S93
     -   **Ubiquitination**: K78
+
+
+* * * * *
 
 ### **NS1** (aa 1-230)
 
