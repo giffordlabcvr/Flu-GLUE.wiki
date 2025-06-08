@@ -73,5 +73,15 @@ An **alignment tree** is only defined when required for MLCA. It serves to:
 
 Example (for IDV segment 4):
 
+```
+AL_ROOT
+└── AL_IDV_SEG4  (reference-constrained alignment for genotyping; clade category = species)
+    ├── AL_IDV_SEG4_D660       (D/660 subtype; REF_IDV_S4_KF425669)
+    ├── AL_IDV_SEG4_Yama2016   (D/Yama2016 subtype; REF_IDV_S4_LC270268)
+    ├── AL_IDV_SEG4_Yama2019   (D/Yama2019 subtype; REF_IDV_S4_LC494108)
+    └── AL_IDV_SEG4_DOK        (D/OK subtype; REF_IDV_S4_KF425655)
+```
+
+Each child alignment is reference-constrained using a designated subtype reference sequence. These subtype-level alignments are used to assign genotypes via Maximum Likelihood Clade Assignment (MLCA).
 
 * * * * *
