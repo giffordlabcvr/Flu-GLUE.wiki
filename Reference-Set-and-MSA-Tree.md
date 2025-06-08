@@ -56,7 +56,7 @@ This requires:
 
 -   A **phylogenetic tree** of clade-defining sequences
 
--   A defined **alignment tree structure** in GLUE, linking the root alignment to the constrained segment alignment
+-   A defined **alignment tree structure** in GLUE (see **[here](https://github.com/giffordlabcvr/gluetools/wiki/Alignments-and-Alignment-Trees#alignment-trees)** for details), linking the root alignment to the constrained segment alignment
 
 At present, **IAV genotyping via MLCA** is not yet implemented in the filtering projects. For IAV, **BLAST-based clade assignment** is used on selected segments (notably 4 and 6).
 
