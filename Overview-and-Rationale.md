@@ -1,6 +1,8 @@
 Dataset Filtering Projects: Overview and Rationale
 --------------------------------------------------
 
+<img src="images/flu-filter-logo.png" align="right" alt="flu-filter" width="300" />
+
 
 ### Why Filtering is Needed
 
